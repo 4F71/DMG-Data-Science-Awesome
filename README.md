@@ -1,6 +1,6 @@
 # DMG Data Science Awesome
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![Made With Love](https://img.shields.io/badge/Made%20With-Love-orange.svg)](https://github.com/chetanraj/awesome-github-badges) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![GitHub pull-requests](https://img.shields.io/github/issues-pr/Developer-MultiGroup/DMG-Data-Science-Awesome.svg)](https://GitHub.com/Developer-MultiGroup/DMG-Data-Science-Awesome/pulls/) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-☕-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/MultiGroup)
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![Made With Love](https://img.shields.io/badge/Made%20With-Love-orange.svg)](https://github.com/chetanraj/awesome-github-badges) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![GitHub pull-requests](https://img.shields.io/github/issues-pr/Developer-MultiGroup/DMG-Data-Science-Awesome.svg)](https://github.com/Developer-MultiGroup/DMG-Data-Science-Awesome/pulls/) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-☕-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/MultiGroup)
 
 
 [![GitHub stars](https://img.shields.io/github/stars/Developer-MultiGroup/DMG-Data-Science-Awesome.svg?style=social&label=Star)](https://github.com/Developer-MultiGroup/DMG-Data-Science-Awesome/stargazers/) [![GitHub forks](https://img.shields.io/github/forks/Developer-MultiGroup/DMG-Data-Science-Awesome.svg?style=social&label=Fork)](https://github.com/Developer-MultiGroup/DMG-Data-Science-Awesome/network/) [![GitHub watchers](https://img.shields.io/github/watchers/Developer-MultiGroup/DMG-Data-Science-Awesome.svg?style=social&label=Watch)](https://github.com/Developer-MultiGroup/DMG-Data-Science-Awesome/watchers/)
@@ -50,7 +50,7 @@
 - [Hackerrank SQL](https://www.hackerrank.com/domains/sql?filters%5Bstatus%5D%5B%5D=unsolved&badge_type=sql) - SQL'de pratik yapın.
 - [NeetCode Data Structures](https://neetcode.io/practice) - Veri yapıları konusunda pratik yapın.
 - [algoleague](https://algoleague.com/) - Çeşitli dillerde algoritma sorularını çözebileceğiniz ve yarışmalara katılabileceğiniz yerli platform.
-- [Grind 75 questions](https://www.techinterviewhandbook.org/grind75/?weeks=8&hours=8) - Planlı bir şekilde algoritma mülakatlarındaki ana konsteptleri halledin.
+- [Grind 75 questions](https://www.techinterviewhandbook.org/grind75/?weeks=8&hours=8) - Planlı bir şekilde algoritma mülakatlarındaki ana konseptleri halledin.
 
 
 ### SQL 
@@ -78,8 +78,8 @@
 
 ### 🔗 Useful Links
 
-- [Veri Defteri](https://veridefteri.com/) - Veri Biliminin bir çok konusu hakkında hem blog hem video tutorialları olan websitesi.
-- [Yapay Zekâ Araştırma İnisiyatifi](https://yz-ai.github.io/kaynaklar/) - Derin öğrenme konusunda birçok iyi kaynağın çevrilmiş hallerinin derlendiği websitesi. 
+- [Veri Defteri](https://veridefteri.com/) - Veri Biliminin birçok konusu hakkında hem blog hem video tutorialları olan web sitesi.
+- [Yapay Zekâ Araştırma İnisiyatifi](https://yz-ai.github.io/kaynaklar/) - Derin öğrenme konusunda birçok iyi kaynağın çevrilmiş hallerinin derlendiği web sitesi. 
 - [Data Science Roadmap](https://roadmap.sh/ai-data-scientist) - Veri bilimi için temel öğrenilmesi gereken konseptleri gösteren akış diyagramı.
 
 ### Introduction to Data Science
@@ -131,7 +131,7 @@
 - ☕[Unsupervised Learning](https://stanford.edu/~shervine/l/tr/teaching/cs-229/cheatsheet-unsupervised-learning): Stanford'un CS229: Machine Learning dersine ait Türkçeye çevrilmiş Gözetimsiz öğrenme notları.
 - [What is Overfitting?](https://www.freecodecamp.org/news/what-is-overfitting-machine-learning/): Overfitting kavramını ve kaçınmanın yollarını öğrenin. 
 - [Scikit Learn Official Document](https://scikit-learn.org/stable/index.html): Temel algoritmalar, preprocess yöntemleri, model başarı ölçümlemeleri gibi Machine Learning'e ait neredeyse bütün konseptler için Python dilinde kullanabileceğiniz scikit-learn'ün resmi dokümantasyonu.
-- [Machine Learning Basics](https://github.com/zotroneneis/machine_learning_basics) - Makine öğrenmesi algoritmalarının hem teorisini hem pratiğini notebooklar üzerinden adım adım implemantasyonuyla birlikte veren repo.
+- [Machine Learning Basics](https://github.com/zotroneneis/machine_learning_basics) - Makine öğrenmesi algoritmalarının hem teorisini hem pratiğini notebooklar üzerinden adım adım implementasyonuyla birlikte veren repo.
 - ☕☕[PapersWithCode](https://paperswithcode.com/) - ML/AI Scientist rollerinde yeni çıkan paperları takip etmek ve elbette bunları hızlıca deneyip çalıştığınız şirket adına işe yararlılığını ölçmek önem taşıyor. Paperswithcode, yeni çıkan paper'ları kodlarıyla birlikte sunuyor.
 - [AIPaper.Dev](https://aipaper.dev/daily) - Alanlarına ayrılmış bir biçimde paperları burada derli toplu görebilirsiniz. Her paper, onu okuyabileceğiniz bir arxiv bağlantısı da içeriyor. Aylık 2$ karşılığında paper özeti gibi ek özelliklere de erişebiliyorsunuz.
 
@@ -175,12 +175,12 @@ Data alanında yazılmış yerli ve yabancı makalelerin listesini görmek için
 - [LLM Nasıl Çalışır?](https://llm-viz-tr.vercel.app/) - LLM'lerin nasıl çalıştığını interaktif bir şekilde anlatan web sitesi.
 - [https://research.aimultiple.com/generative-ai-applications/](https://research.aimultiple.com/generative-ai-applications/) - GenAI gerçek hayat örnekleri.
 - [Haystack Cookbook](https://github.com/deepset-ai/haystack-cookbook) - Farklı araçlar kullanılarak yapılmış çeşitli GenAI uygulama örnekleri bulabileceğiniz bir repo.
-- [Prompt Engineering Guide](https://www.promptingguide.ai/) - Promt engineering temellerini detaylı bir şekilde öğrenin.
+- [Prompt Engineering Guide](https://www.promptingguide.ai/) - Prompt engineering temellerini detaylı bir şekilde öğrenin.
 - [Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) - Hugging Face tarafından verilen agents kursu.
 - [MCP Course](https://huggingface.co/learn/mcp-course/unit0/introduction) - Hugging Face tarafından verilen MCP kursu.
 - ☕ [LLM Course](https://github.com/mlabonne/llm-course) - LLM'leri notebooklar üzerinden detaylı anlatan repo. 
 - ☕ [GenAI Agents](https://github.com/NirDiamant/GenAI_Agents) - Birçok farklı konsteptte agent notebookunu başlangıçtan ileri seviyeye doğru anlatan repo.
-- ☕☕ [Annotated Research Paper Implementations](https://nn.labml.ai/) - Milestone paperların torch tabanlı implemanstasyonlarını içeren websitesi.
+- ☕☕ [Annotated Research Paper Implementations](https://nn.labml.ai/) - Milestone paperların torch tabanlı implementasyonlarını içeren web sitesi.
 - [LLM Engineers Handbook](https://github.com/PacktPublishing/LLM-Engineers-Handbook) - Başlangıç seviyesinden deploy almaya kadar giden LLM ve RAG uygulamalarınızı AWS içerisinde deploylamayı gösteren repo ve kitap.
   
 ### 📹 Video Tutorials
@@ -192,7 +192,7 @@ Data alanında yazılmış yerli ve yabancı makalelerin listesini görmek için
 -  [LangChain Academy](https://academy.langchain.com/collections) - LangChain Academy'den güncel GenAI teknolojilerini öğrenin.
 -  [Build a Large Language Model (From Scratch)](https://www.youtube.com/playlist?list=PLTKMiZHVd_2IIEsoJrWACkIxLRdfMlw11) - Sebastian Raschka'nın Build a Large Language Model kitabının anlatımını yaptığı yt serisi.
 -  ☕ [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI) - Karpathy ile LLM'lerin temellerine derin bir dalış yapın.
--  [GenAI wit Gradio](https://www.deeplearning.ai/short-courses/building-generative-ai-applications-with-gradio/) - Gradio ile GenAI uygulamalarının nasıl deploy edileceğini öğrenin.
+-  [GenAI with Gradio](https://www.deeplearning.ai/short-courses/building-generative-ai-applications-with-gradio/) - Gradio ile GenAI uygulamalarının nasıl deploy edileceğini öğrenin.
 -  ☕ [Multi AI Agent Systems with crewAI](https://www.deeplearning.ai/short-courses/multi-ai-agent-systems-with-crewai/) - Multi Agent sistemlerin temellerini CrewAI ile öğrenin.
 -  ☕☕ [Practical Multi AI Agents and Advanced Use Cases with crewAI](https://www.deeplearning.ai/short-courses/practical-multi-ai-agents-and-advanced-use-cases-with-crewai/) - Çeşitli AI Agent senaryolarını Crew AI üzerinden deneyimleyin.
 
@@ -205,7 +205,7 @@ Data alanında yazılmış yerli ve yabancı makalelerin listesini görmek için
 - ☕[ModernBERT](https://huggingface.co/blog/modernbert) - Modernleştirilmiş Bert mimarisini öğrenin.
 - ☕[Building effective agents](https://www.anthropic.com/research/building-effective-agents) - Efektif agent nasıl geliştirilir?
 - ☕ [How to generate text: using different decoding methods for language generation with Transformers](https://huggingface.co/blog/how-to-generate) - Transformers modelleri nasıl metin üretiyor?
-- ☕ [Create a Swarm of Agents](https://haystack.deepset.ai/blog/swarm-of-agents) - OpenAI'ın Swarm konseptini başka modellerle (Llama, Antropic Claude vs.) nasıl yapılacağını anlatan bir blog yazısı
+- ☕ [Create a Swarm of Agents](https://haystack.deepset.ai/blog/swarm-of-agents) - OpenAI'ın Swarm konseptini başka modellerle (Llama, Anthropic Claude vs.) nasıl yapılacağını anlatan bir blog yazısı
 - ☕☕ [LLM Workshop](https://github.com/rasbt/LLM-workshop-2024) - LLM temellerini notebooklar üzerinden detaylı bir şekilde öğrenin.
 - ☕☕ [Transformers From Scratch](https://blog.matdmiller.com/posts/2023-06-10_transformers/notebook.html) - Sıfırdan Transformers mimarisini öğrenin.
 - ☕☕ [Llama 3 from Scratch](https://github.com/naklecha/llama3-from-scratch/blob/main/llama3-from-scratch.ipynb) - Llama 3 modelini sıfırdan implemente eden eğlenceli bir notebook.
@@ -274,7 +274,7 @@ Data alanında yazılmış yerli ve yabancı makalelerin listesini görmek için
 **[`^        back to top        ^`](#dmg-data-science-awesome)**
 
 ### 🔗 Useful Links
-- [Turkish NLP Resources](https://turkce.netlify.app/) - Türkçe NLP kaynaklarının derlendiği websitesi.
+- [Turkish NLP Resources](https://turkce.netlify.app/) - Türkçe NLP kaynaklarının derlendiği web sitesi.
 - [NLP Cheat Sheet Repo](https://github.com/janlukasschroeder/nlp-cheat-sheet-python) - Python NLP Cheat Sheet
 - [High-Quality Resources for studying NLP](https://medium.com/nlplanet/awesome-nlp-18-high-quality-resources-for-studying-nlp-1b4f7fd87322) - Kaliteli NLP kaynakları
 
@@ -361,19 +361,19 @@ Derin Öğrenme'nin üç büyük framework'ünün linkleri. Önce Tensorflow vey
 
 ## Courses
 
-- [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) - DataTalksClub isimli topluluğun MLOps Zoocamp'i. Self-paced, ama dönem dönem online canlı derslerle dünyanın her yerinden katılımcılarla da senkron bir şekilde ödevli takipli alabiliyorsunuz kursu. Aynı repodan topluluğun web sitesine gidip diğer kursları inceleyebilir ve topluluğa özel kanallara da katılabilirsiniz.
+- [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) - DataTalksClub isimli topluluğun MLOps Zoomcamp'i. Self-paced, ama dönem dönem online canlı derslerle dünyanın her yerinden katılımcılarla da senkron bir şekilde ödevli takipli alabiliyorsunuz kursu. Aynı repodan topluluğun web sitesine gidip diğer kursları inceleyebilir ve topluluğa özel kanallara da katılabilirsiniz.
 
-- [MLOps Roadmap](https://roadmap.sh/mlops) - Roadmap.sh, teknolojinin pek çok alanı ile ilgili oldukça detaylı, takip etmesi belki bir yılı bulabilecek dolu dolu roadmapler sunuyor, MLOps roadmapi de bunlardan biri.
+- [MLOps Roadmap](https://roadmap.sh/mlops) - Roadmap.sh, teknolojinin pek çok alanı ile ilgili oldukça detaylı, takip etmesi belki bir yılı bulabilecek dolu dolu roadmap’ler sunuyor, MLOps roadmapi de bunlardan biri.
 
 ## Blogs
 
 - [Marvelous MLOps](https://marvelousmlops.substack.com/) - MLOps'a dair takip edilesi bir blog, aynı isimli bir Linkedin sayfaları da var, orada daha aktifler. 
 
-- ☕☕[Google Vertex AI](https://cloud.google.com/vertex-ai) - Google'ın AI platformu Vertex AI'ın dokümanı. Cloud'a dair pek çok doküman&kaynak bulunabilir elbette ama öğrenmenin en iyi yolu kesinlikle orjinal dokümanları incelemek.
+- ☕☕[Google Vertex AI](https://cloud.google.com/vertex-ai) - Google'ın AI platformu Vertex AI'ın dokümanı. Cloud'a dair pek çok doküman&kaynak bulunabilir elbette ama öğrenmenin en iyi yolu kesinlikle orijinal dokümanları incelemek.
 
 - ☕☕[AWS Bedrock Samples](https://github.com/aws-samples/amazon-bedrock-samples) - AWS Bedrock örneklerini içeren repo.
 
-- ☕[Google Cloud Docs](https://cloud.google.com/docs) Google'ın cloud altyapsına dair, konularına ayrılmış kendi dokümanları. Google, ilk hesap açılışında 300 dolarlık bedava kredi de sunuyor.
+- ☕[Google Cloud Docs](https://cloud.google.com/docs) Google'ın cloud altyapısına dair, konularına ayrılmış kendi dokümanları. Google, ilk hesap açılışında 300 dolarlık bedava kredi de sunuyor.
 
 ## Video Tutorials
 
